@@ -1,1 +1,11 @@
 
+# 基础知识
+    dll = dynamic...links
+    动态链接 
+    g++编译器
+    cl.exe编译器-微软
+    cpp -- .o -- .exe --+dll
+    include 文件夹 
+        .h文件 -- 与库文件配合使用 -- 产品说明书
+    .vscode 文件夹
+    
